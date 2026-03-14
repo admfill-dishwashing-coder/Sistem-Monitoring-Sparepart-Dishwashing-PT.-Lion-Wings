@@ -1,2 +1,2 @@
-# Sistem-Monitoring-Sparepart-Dishwashing-PT.-Lion-Wings
+# Sistem Monitoring Sparepart Dishwashing, PT.-Lion-Wings
 SPARE PART DISHWASHING
